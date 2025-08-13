@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f8ff;
+  color: #333;
+}
+header {
+  background-color: #006994;
+  color: white;
+  padding: 1em 0;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+}
+.hero {
+  background: #006994;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+section {
+  padding: 60px 5%;
+}
+.tour-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.tour {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+}
+.tour img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.reserva form,
+.contacto,
+.faq,
+.testimonios,
+.galeria {
+  max-width: 800px;
+  margin: auto;
+}
+input, select, textarea, button {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.btn {
+  background-color: #006994;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  background: #003d59;
+  color: white;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+blockquote {
+  background: #e0f7ff;
+  border-left: 5px solid #00aaff;
+  padding: 10px 20px;
+  margin: 20px 0;
+  font-style: italic;
+}
+img {
+  max-width: 100%;
+  border-radius: 8px;
+}
